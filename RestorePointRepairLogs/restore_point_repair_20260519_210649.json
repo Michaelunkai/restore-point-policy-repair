@@ -1,0 +1,28 @@
+﻿{
+    "Status":  "LISTED",
+    "Failures":  [
+
+                 ],
+    "Drive":  "C:\\",
+    "LogPath":  "F:\\study\\Windows\\System\\Administration\\Recovery\\SystemRestore\\RestorePointPolicyRepair\\RestorePointRepairLogs\\restore_point_repair_20260519_210649.log",
+    "RestorePoints":  [
+                          {
+                              "SequenceNumber":  14,
+                              "Description":  "try",
+                              "CreationTime":  "20260519180015.461977-000"
+                          }
+                      ],
+    "Services":  [
+                     {
+                         "Name":  "swprv",
+                         "Status":  4,
+                         "StartType":  3
+                     },
+                     {
+                         "Name":  "VSS",
+                         "Status":  4,
+                         "StartType":  3
+                     }
+                 ],
+    "Time":  "2026-05-19T21:06:50.7874691+03:00"
+}

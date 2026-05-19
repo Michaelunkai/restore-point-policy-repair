@@ -1,0 +1,15 @@
+# Windows / PowerShell local noise
+*.tmp
+*.bak
+*.old
+*.log.tmp
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editors
+.vscode/
+.idea/
+
+# Keep repair logs/reports/reg backups because this repository intentionally documents verified repair evidence.
+!RestorePointRepairLogs/

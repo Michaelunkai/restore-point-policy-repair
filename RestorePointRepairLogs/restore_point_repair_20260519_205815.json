@@ -1,0 +1,24 @@
+﻿{
+    "Status":  "SELFTEST_OK",
+    "Failures":  [
+
+                 ],
+    "Drive":  "C:\\",
+    "LogPath":  "F:\\Downloads\\respo\\RestorePointRepairLogs\\restore_point_repair_20260519_205815.log",
+    "RestorePoints":  [
+
+                      ],
+    "Services":  [
+                     {
+                         "Name":  "swprv",
+                         "Status":  4,
+                         "StartType":  3
+                     },
+                     {
+                         "Name":  "VSS",
+                         "Status":  4,
+                         "StartType":  3
+                     }
+                 ],
+    "Time":  "2026-05-19T20:59:01.3305864+03:00"
+}
